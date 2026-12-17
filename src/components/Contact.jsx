@@ -17,14 +17,10 @@ const Contact = () => {
       id="contact"
       className="bg-white text-black py-24 px-6 md:px-12"
     >
-
       <div className="max-w-7xl mx-auto">
 
         {/* Heading */}
-        <div
-          data-aos="fade-up"
-          className="mb-14"
-        >
+        <div data-aos="fade-up" className="mb-14">
           <p className="text-sm font-semibold tracking-[0.25em] uppercase text-gray-500 mb-3">
             Get In Touch
           </p>
@@ -46,48 +42,37 @@ const Contact = () => {
           {/* Email */}
           <a
             href="mailto:venkatprakash05972@gmail.com"
-            data-aos="fade-up"
-            data-aos-delay="100"
-            className="p-7 rounded-2xl border border-gray-200 bg-gray-50 hover:bg-gray-100 transition-all duration-300 hover:-translate-y-2"
+            className="group p-8 border border-gray-200 rounded-2xl hover:bg-black hover:text-white transition-all duration-300"
           >
-            <p className="text-sm uppercase tracking-widest text-gray-500 mb-3">
+            <p className="text-sm text-gray-500 group-hover:text-gray-400 mb-3">
               Email
             </p>
-
-            <h3 className="text-lg font-semibold break-all">
+            <p className="text-base md:text-lg font-semibold break-all">
               venkatprakash05972@gmail.com
-            </h3>
+            </p>
           </a>
 
           {/* Phone */}
           <a
             href="tel:+917397154850"
-            data-aos="fade-up"
-            data-aos-delay="200"
-            className="p-7 rounded-2xl border border-gray-200 bg-gray-50 hover:bg-gray-100 transition-all duration-300 hover:-translate-y-2"
+            className="group p-8 border border-gray-200 rounded-2xl hover:bg-black hover:text-white transition-all duration-300"
           >
-            <p className="text-sm uppercase tracking-widest text-gray-500 mb-3">
+            <p className="text-sm text-gray-500 group-hover:text-gray-400 mb-3">
               Phone
             </p>
-
-            <h3 className="text-lg font-semibold">
-              +91 73971 54850
-            </h3>
+            <p className="text-lg font-semibold">
+              +91 7397154850
+            </p>
           </a>
 
           {/* Location */}
-          <div
-            data-aos="fade-up"
-            data-aos-delay="300"
-            className="p-7 rounded-2xl border border-gray-200 bg-gray-50"
-          >
-            <p className="text-sm uppercase tracking-widest text-gray-500 mb-3">
+          <div className="p-8 border border-gray-200 rounded-2xl hover:bg-black hover:text-white transition-all duration-300">
+            <p className="text-sm text-gray-500 mb-3">
               Location
             </p>
-
-            <h3 className="text-lg font-semibold">
+            <p className="text-lg font-semibold">
               Chennai, India
-            </h3>
+            </p>
           </div>
 
         </div>
@@ -95,30 +80,27 @@ const Contact = () => {
         {/* Bottom CTA */}
         <div
           data-aos="fade-up"
-          className="mt-10 p-8 md:p-10 rounded-2xl bg-black text-white flex flex-col md:flex-row items-start md:items-center justify-between gap-6"
+          className="mt-10 p-8 md:p-12 bg-black text-white rounded-3xl"
         >
+          <p className="text-sm text-gray-400 uppercase tracking-widest mb-3">
+            Open to Opportunities
+          </p>
 
-          <div>
-            <p className="text-gray-400 text-sm uppercase tracking-widest mb-2">
-              Open to Opportunities
-            </p>
-
-            <h3 className="text-2xl md:text-3xl font-bold">
-              Let's build quality software together.
-            </h3>
-          </div>
+          <h3 className="text-3xl md:text-5xl font-bold mb-6">
+            Let's build quality software together.
+          </h3>
 
           <a
-            href="mailto:venkatprakash05972@gmail.com"
-            className="px-6 py-3 rounded-full bg-white text-black font-semibold hover:bg-gray-200 transition"
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=venkatprakash05972@gmail.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block px-7 py-3 rounded-full bg-white text-black font-semibold hover:bg-gray-200 transition-all duration-300"
           >
             Send Me an Email
           </a>
-
         </div>
 
       </div>
-
     </section>
   );
 };

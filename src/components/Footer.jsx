@@ -3,7 +3,6 @@ import React from 'react';
 const Footer = () => {
   return (
     <footer className="w-full bg-black text-white px-6 md:px-12 py-16">
-
       <div className="max-w-7xl mx-auto">
 
         {/* Top Section */}
@@ -25,7 +24,6 @@ const Footer = () => {
             <p className="text-sm text-gray-400 mb-3">
               Open to Opportunities
             </p>
-
             <a
               href="#contact"
               className="text-white underline underline-offset-4 hover:text-gray-400 transition"
@@ -39,7 +37,6 @@ const Footer = () => {
             <p className="text-sm text-gray-400">
               Chennai, India
             </p>
-
             <p className="text-sm text-gray-400 mt-2">
               2026
             </p>
@@ -47,23 +44,12 @@ const Footer = () => {
 
         </div>
 
-
         {/* Big Name */}
         <div className="overflow-hidden">
-          <h2
-            className="
-              text-[18vw]
-              md:text-[15vw]
-              font-bold
-              leading-none
-              tracking-[-0.06em]
-              text-white
-            "
-          >
+          <h2 className="text-[18vw] md:text-[15vw] font-bold leading-none tracking-[-0.06em] text-white">
             
           </h2>
         </div>
-
 
         {/* Bottom Section */}
         <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 mt-10 pt-6 border-t border-gray-800">
@@ -72,20 +58,19 @@ const Footer = () => {
             © 2026 Venkatesh K. All rights reserved.
           </p>
 
-          <div className="flex gap-6">
-
-           <a
-  href="mailto:venkatprakash05972@gmail.com"
-  className="text-sm text-gray-400 hover:text-white transition cursor-pointer"
->
-  Email
-</a>
+          <div className="flex flex-wrap gap-6">
+            <a
+              href="mailto:venkatprakash05972@gmail.com"
+              className="text-sm text-gray-400 hover:text-white transition"
+            >
+              Email
+            </a>
 
             <a
               href="tel:+917397154850"
               className="text-sm text-gray-400 hover:text-white transition"
             >
-              Phone
+              Call
             </a>
 
             <a
@@ -94,13 +79,10 @@ const Footer = () => {
             >
               Back to Top ↑
             </a>
-
           </div>
 
         </div>
-
       </div>
-
     </footer>
   );
 };

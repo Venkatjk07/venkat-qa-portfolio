@@ -2,7 +2,7 @@ import React, { useEffect } from 'react';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 
-import profilePhoto from '../assets/about/photo1.jpeg';
+import profilePhoto from '../assets/about/Photo1.jpeg';
 
 const About = () => {
 
@@ -158,7 +158,7 @@ const About = () => {
 
             {/* Resume */}
             <a
-  href="/Venkatesh_Resume.pdf"
+  href="/Venkat_Resume.pdf"
   target="_blank"
   rel="noopener noreferrer"
   className="
